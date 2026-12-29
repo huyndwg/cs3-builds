@@ -1,0 +1,8 @@
+{
+  "name": "huyndwg Vietnamese Repo",
+  "description": "Nguồn C & BluPhim for CloudStream",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/huyndwg/cs3-builds/main/plugins.json"
+  ]
+}

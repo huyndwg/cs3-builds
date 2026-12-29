@@ -1,0 +1,46 @@
+[
+    {
+        "iconUrl": "https://gitlab.com/tearrs/movie/-/raw/main/icon/bluphim.ico",
+        "fileHash": "sha256-7294c15d492b3dfb3258333f5b4146d9e8b96594a57505cc256ecf1089020871",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/huyndwg/cs3-builds",
+        "fileSize": 15303,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "huyndwg"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 2,
+        "internalName": "BluPhimProvider",
+        "description": "BluPhim (huyndwg) - bluphim.cam, clean UX & direct HLS playback",
+        "url": "https://raw.githubusercontent.com/huyndwg/cs3-builds/main/BluPhimProvider.cs3",
+        "name": "BluPhimProvider"
+    },
+    {
+        "iconUrl": "https://gitlab.com/tearrs/movie/-/raw/main/icon/nguonc.ico",
+        "fileHash": "sha256-7c3f1bc70de0f266c1f740a30a7ef89fa402a4fa39b005cc0be87d695b0e57a3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/huyndwg/cs3-builds",
+        "fileSize": 50552,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "huyndwg"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 10,
+        "internalName": "NguonCProvider",
+        "description": "Nguồn C (huyndwg) - phim.nguonc.com, TMDB metadata, SUB/DUB badges & StreamC HLS fix",
+        "url": "https://raw.githubusercontent.com/huyndwg/cs3-builds/main/NguonCProvider.cs3",
+        "name": "NguonCProvider"
+    }
+]
